@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { FileText } from "lucide-react";
+import { Link } from "react-router-dom";
 
 const CitizensDraft = () => {
   return (
@@ -13,35 +14,37 @@ const CitizensDraft = () => {
           </div>
           
           <h2 className="text-4xl md:text-5xl font-bold mb-6">
-            Let's make cruelty punishable — not ignorable.
+            Citizens' Draft Animal Welfare Bill 2025
           </h2>
           
           <p className="text-xl text-primary-foreground/90 mb-8 leading-relaxed">
             The Prevention of Cruelty to Animals Act still fines as low as ₹50.
-            Our Citizens' Draft proposes stronger penalties and kinder
-            governance. Read, comment, and share.
+            Our comprehensive Citizens' Draft proposes stronger penalties, clear welfare standards,
+            and a compensation framework for animal protection. Read, comment, and share.
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button
+              asChild
               size="lg"
               className="bg-primary-foreground text-primary hover:bg-primary-foreground/90 text-lg px-8 py-6 shadow-xl"
-              onClick={() => window.open("https://docs.google.com/document/d/example", "_blank")}
             >
-              View Draft →
+              <Link to="/animal-welfare-bill">
+                Read Full Document →
+              </Link>
             </Button>
             <Button
               size="lg"
               variant="outline"
               className="border-primary-foreground text-primary-foreground hover:bg-primary-foreground/10 text-lg px-8 py-6"
-              onClick={() => window.open("https://twitter.com/intent/tweet?text=I%20support%20stronger%20animal%20protection%20laws%20%23CitizensDraft%20%40HimanshiGhar", "_blank")}
+              onClick={() => window.open("https://twitter.com/intent/tweet?text=I%20support%20the%20Citizens%20Draft%20Animal%20Welfare%20Bill%202025%20%23AnimalWelfare%20%40HimanshiGhar", "_blank")}
             >
               Share on Social Media
             </Button>
           </div>
           
           <p className="mt-8 text-sm text-primary-foreground/70">
-            Join thousands of citizens demanding change. Your voice matters.
+            Comprehensive 16-page document with detailed provisions for animal welfare, enforcement, and compensation framework.
           </p>
         </div>
       </div>

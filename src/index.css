@@ -8,8 +8,8 @@ All colors MUST be HSL.
 
 @layer base {
   :root {
-    --background: 39 100% 96%;
-    --foreground: 0 0% 13%;
+    --background: 39 100% 97%; /* Cream background #FFF7EC */
+    --foreground: 0 0% 13%; /* Charcoal text #222 */
 
     --card: 0 0% 100%;
     --card-foreground: 0 0% 13%;
@@ -17,24 +17,24 @@ All colors MUST be HSL.
     --popover: 0 0% 100%;
     --popover-foreground: 0 0% 13%;
 
-    --primary: 152 65% 33%;
-    --primary-foreground: 39 100% 96%;
+    --primary: 152 71% 32%; /* Green #1E8E5A */
+    --primary-foreground: 39 100% 97%;
 
-    --secondary: 205 100% 90%;
+    --secondary: 205 100% 90%; /* Light blue accent #CCE7FF */
     --secondary-foreground: 0 0% 13%;
 
-    --muted: 39 50% 90%;
+    --muted: 39 50% 92%;
     --muted-foreground: 0 0% 40%;
 
-    --accent: 152 65% 40%;
-    --accent-foreground: 39 100% 96%;
+    --accent: 205 100% 85%; /* Light blue accent variations */
+    --accent-foreground: 0 0% 13%;
 
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 39 100% 96%;
 
-    --border: 39 30% 85%;
-    --input: 39 30% 85%;
-    --ring: 152 65% 33%;
+    --border: 39 30% 88%;
+    --input: 39 30% 88%;
+    --ring: 152 71% 32%;
 
     --radius: 1rem;
     
