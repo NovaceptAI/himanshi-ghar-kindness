@@ -6,7 +6,7 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '.
 import { delhiAnimalNetwork, emergencyHelplines } from '../data/delhiAnimalNetwork';
 
 const MedicalAssistance = () => {
-  const [selectedZone, setSelectedZone] = useState('');
+  const [selectedZone, setSelectedZone] = useState<string>("");
 
   const getOwnershipColor = (ownership) => {
     if (ownership.includes('Government')) return 'bg-blue-100 text-blue-800';
@@ -102,16 +102,17 @@ const MedicalAssistance = () => {
       <div className="mb-8">
         <div className="flex flex-col sm:flex-row gap-4 items-center">
           <h2 className="text-2xl font-bold text-gray-900">Find Facilities by Zone</h2>
-          <Select value={selectedZone} onValueChange={setSelectedZone}>
+          <Select
+            value={selectedZone || "__all__"}
+            onValueChange={(v) => setSelectedZone(v === "__all__" ? "" : v)}
+          >
             <SelectTrigger className="w-full sm:w-80">
               <SelectValue placeholder="Select a zone or view all" />
             </SelectTrigger>
             <SelectContent>
-              <SelectItem value="">All Zones</SelectItem>
+              <SelectItem value="__all__">All Zones</SelectItem>
               {Object.entries(delhiAnimalNetwork).map(([key, zone]) => (
-                <SelectItem key={key} value={key}>
-                  {zone.name}
-                </SelectItem>
+                <SelectItem key={key} value={key}>{zone.name}</SelectItem>
               ))}
             </SelectContent>
           </Select>

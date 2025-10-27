@@ -11,7 +11,7 @@ backlog = 2048
 # Worker processes
 workers = multiprocessing.cpu_count() * 2 + 1
 worker_class = "sync"
-worker_connections = 1000
+# worker_connections = 24
 timeout = 30
 keepalive = 2
 
@@ -19,16 +19,16 @@ keepalive = 2
 max_requests = 1000
 max_requests_jitter = 50
 
-# Preload application for better performance
-preload_app = True
+# Preload application for better performancez̄
+preload_app = False
 
 # User and group to run as (set these in production)
 # user = "www-data"
 # group = "www-data"
 
 # Logging
-accesslog = "/var/log/gunicorn/himanshi-ghar-access.log"
-errorlog = "/var/log/gunicorn/himanshi-ghar-error.log"
+accesslog = "-"
+errorlog  = "-"
 loglevel = "info"
 access_log_format = '%(h)s %(l)s %(u)s %(t)s "%(r)s" %(s)s %(b)s "%(f)s" "%(a)s"'
 
@@ -36,10 +36,10 @@ access_log_format = '%(h)s %(l)s %(u)s %(t)s "%(r)s" %(s)s %(b)s "%(f)s" "%(a)s"
 proc_name = "himanshi-ghar-website"
 
 # PID file
-pidfile = "/var/run/gunicorn/himanshi-ghar.pid"
+# pidfile = "/var/run/gunicorn/himanshi-ghar.pid"
 
 # Temporary directory
-tmp_upload_dir = None
+# tmp_upload_dir = None
 
 # Environment variables
 raw_env = [
